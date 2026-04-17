@@ -1,0 +1,6 @@
+anthropic
+sentence-transformers
+pgvector
+psycopg2-binary
+pypdf
+python-dotenv
